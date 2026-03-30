@@ -39,7 +39,7 @@ const App: React.FC = () => {
   const [slides, setSlides] = useState<SlideData[]>(INITIAL_SLIDES);
   const [activeIndex, setActiveIndex] = useState(0);
   const [theme, setTheme] = useState<DesignTheme>(THEMES[0]);
-  const [customCss, setCustomCss] = useState<string>(`/* أضف كود CSS مخصص هنا */\n.slide-title {\n  font-weight: 800;\n}`);
+  const [customCss, setCustomCss] = useState<string>(`/* تتيح لك هذه الواجهة إضافة تعديلات CSS مخصصة */\n.slide-title {\n  letter-spacing: -0.02em;\n}\n.feature-card {\n  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.4);\n}`);
   const [selectedLogo, setSelectedLogo] = useState<string | null>(null);
   const [isExporting, setIsExporting] = useState(false);
 
@@ -418,8 +418,8 @@ const App: React.FC = () => {
 
           {/* Footer Area */}
           <div className="slide-footer">
-            <div className="slide-footer-text slide-footer-text--right">منصة المستثمر</div>
-            <div className="slide-footer-text slide-footer-text--left">al_investor.com</div>
+            <div className="slide-footer-text slide-footer-text--right">منصة المستثمر الاقتصادية</div>
+            <div className="slide-footer-text slide-footer-text--left">al-investor.com</div>
           </div>
         </div>
 
